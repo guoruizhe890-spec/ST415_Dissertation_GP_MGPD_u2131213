@@ -1,18 +1,58 @@
-# macOS system files
+# Operating-system metadata
 .DS_Store
+Thumbs.db
+Desktop.ini
 
-# Python cache files
+# Python bytecode and caches
 __pycache__/
 *.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
 
-# Jupyter notebook checkpoints
+# Jupyter
 .ipynb_checkpoints/
 
-# Virtual environments
+# Virtual environments and environment variables
 .venv/
 venv/
 env/
+ENV/
+.env
+.env.*
+!.env.example
 
-# Temporary files
+# Packaging and coverage
+build/
+dist/
+*.egg-info/
+.coverage
+.coverage.*
+htmlcov/
+
+# IDE-local settings
+.vscode/
+.idea/
+*.code-workspace
+
+# Temporary files, logs, and interrupted-run checkpoints
 *.tmp
+*.temp
 *.log
+*.bak
+*.swp
+*~
+*_partial.npz
+*_checkpoint.csv
+*_checkpoint.json
+*_checkpoint.npz
+
+# Local scratch directories
+tmp/
+temp/
+scratch/
+
+# The outputs*/ directories are intentionally NOT ignored: completed saved
+# results are part of the repository's reproducibility record.

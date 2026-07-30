@@ -1,0 +1,7 @@
+set_index,pair_id,param1,param2,true_param1,true_param2,sim1_score_min_param1,sim1_score_min_param2,sim1_euclidean_dist
+1,sigma_squared_length_scale,sigma_squared,length_scale,2.0,1.5,1.2041,1.1122,0.8853
+1,sigma_gamma,sigma,gamma,1.0,0.5,0.9245,0.5776,0.1082
+2,sigma_squared_length_scale,sigma_squared,length_scale,4.2,1.3,3.1429,1.1633,1.0659
+2,sigma_gamma,sigma,gamma,0.65,0.4,0.5776,0.3939,0.0727
+3,sigma_squared_length_scale,sigma_squared,length_scale,3.6,1.1,4.2653,2.5408,1.587
+3,sigma_gamma,sigma,gamma,0.9,0.3,1.1327,0.5041,0.3095

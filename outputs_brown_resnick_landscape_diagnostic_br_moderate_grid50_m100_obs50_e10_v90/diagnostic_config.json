@@ -1,0 +1,13 @@
+{
+  "scenario": "br_moderate",
+  "true_alpha": 1.0,
+  "true_range": 4.0,
+  "grid_size": 50,
+  "model_samples": 100,
+  "n_observations": 50,
+  "score_label": "e10_v90",
+  "energy_weight": 0.1,
+  "variogram_weight": 0.9,
+  "base_seed": 21240204,
+  "elapsed_seconds": 4584.289049999999
+}

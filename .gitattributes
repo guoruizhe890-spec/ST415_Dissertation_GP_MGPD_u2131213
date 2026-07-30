@@ -1,2 +1,15 @@
-# Auto detect text files and perform LF normalization
+# Normalise source and documentation files to LF.
 * text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.ipynb text eol=lf
+
+# Treat research data and generated figures/arrays as binary.
+*.RData binary
+*.png binary
+*.npz binary

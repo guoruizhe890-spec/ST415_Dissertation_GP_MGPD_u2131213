@@ -1,0 +1,9 @@
+{
+  "config_signature": "{\"config\": {\"burnin\": 1000, \"checkpoint_every\": 50, \"dataset_seed_base\": 20240204, \"energy_weight\": 0.5, \"fixed_score_seed\": 42, \"force_recompute_score_landscapes\": false, \"landscape_grid_size\": 50, \"learning_rate\": 1.0, \"locations_per_dimension\": 10, \"m_keep\": 1000, \"model_samples\": 100, \"n_days\": 50, \"resume_from_checkpoint\": true, \"smooth_sigma\": 1.0, \"variogram_weight\": 0.5}, \"pair_id\": \"sigma_gamma\", \"pair_names\": [\"sigma\", \"gamma\"], \"set_index\": 1, \"true_params\": {\"gamma\": 0.5, \"length_scale\": 1.5, \"sigma\": 1.0, \"sigma_squared\": 2.0}}",
+  "last_iteration": 2000,
+  "total_iterations": 2000,
+  "accepted": 362,
+  "acceptance_rate_so_far": 0.181,
+  "complete": true,
+  "updated_at": "2026-07-09T00:00:25.729400"
+}

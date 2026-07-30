@@ -1,0 +1,17 @@
+{
+  "locations_per_dimension": 10,
+  "model_samples": 100,
+  "n_days": 50,
+  "energy_weight": 0.5,
+  "variogram_weight": 0.5,
+  "burnin": 1000,
+  "m_keep": 1000,
+  "learning_rate": 1.0,
+  "landscape_grid_size": 50,
+  "fixed_score_seed": 42,
+  "dataset_seed_base": 20240204,
+  "checkpoint_every": 50,
+  "resume_from_checkpoint": true,
+  "force_recompute_score_landscapes": false,
+  "smooth_sigma": 1.0
+}

@@ -1,0 +1,36 @@
+{
+  "scenario_name": "br_moderate",
+  "true_alpha": 1.0,
+  "true_range": 4.0,
+  "locations_per_dimension": 10,
+  "n_observations": 50,
+  "model_samples": 100,
+  "m_keep": 1000,
+  "burnin": 1000,
+  "proposal_sd_alpha_log": 0.25,
+  "proposal_sd_range_log": 0.3,
+  "alpha_bounds": [
+    0.15,
+    1.95
+  ],
+  "range_bounds": [
+    0.5,
+    12.0
+  ],
+  "energy_weight": 0.1,
+  "variogram_weight": 0.9,
+  "learning_rate": 1.0,
+  "posterior_bins": 15,
+  "seed": 20260702,
+  "fixed_score_seed": 20270702,
+  "checkpoint_every": 50,
+  "resume_from_checkpoint": true,
+  "total_iterations": 2000,
+  "accepted": 965,
+  "acceptance_rate": 0.4825,
+  "elapsed_seconds": 0.06655080000018643,
+  "resumed_from_checkpoint": true,
+  "completed_from_checkpoint": true,
+  "checkpoint_chain_path": "\\\\henchy.ads.warwick.ac.uk\\user63\\u\\u2131213\\Desktop\\ST415_Dissertation_GP_MGPD_u2131213\\outputs_brown_resnick_mh_simulation3A\\mh_chain_checkpoint.csv",
+  "checkpoint_state_path": "\\\\henchy.ads.warwick.ac.uk\\user63\\u\\u2131213\\Desktop\\ST415_Dissertation_GP_MGPD_u2131213\\outputs_brown_resnick_mh_simulation3A\\mh_checkpoint_state.json"
+}
