@@ -1,0 +1,20 @@
+{
+  "config_signature": "{\"alpha_bounds\": [0.15, 1.95], \"burnin\": 1000, \"energy_weight\": 0.1, \"fixed_score_seed\": 20270702, \"learning_rate\": 1.0, \"locations_per_dimension\": 10, \"m_keep\": 1000, \"model_samples\": 100, \"n_observations\": 50, \"posterior_bins\": 15, \"proposal_sd_alpha_log\": 0.25, \"proposal_sd_range_log\": 0.3, \"range_bounds\": [0.5, 12.0], \"scenario_name\": \"br_moderate\", \"seed\": 20260702, \"true_alpha\": 1.0, \"true_range\": 4.0, \"variogram_weight\": 0.9}",
+  "last_iteration": 2000,
+  "total_iterations": 2000,
+  "complete": true,
+  "checkpoint_every": 50,
+  "updated_at": "2026-08-20T03:54:04.082998",
+  "diagnostics": {
+    "total_iterations": 2000,
+    "burnin": 1000,
+    "m_keep": 1000,
+    "accepted": 965,
+    "acceptance_rate": 0.4825,
+    "elapsed_seconds": 18801.335013599994,
+    "resumed_from_checkpoint": false,
+    "completed_from_checkpoint": false,
+    "checkpoint_chain_path": "e:\\Development\\ST415_Dissertation_GP_MGPD_u2131213\\outputs_brown_resnick_mh_simulation3A\\mh_chain_checkpoint.csv",
+    "checkpoint_state_path": "e:\\Development\\ST415_Dissertation_GP_MGPD_u2131213\\outputs_brown_resnick_mh_simulation3A\\mh_checkpoint_state.json"
+  }
+}

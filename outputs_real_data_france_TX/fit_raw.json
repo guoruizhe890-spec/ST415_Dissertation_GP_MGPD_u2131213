@@ -1,0 +1,22 @@
+{
+  "method": "raw",
+  "parameters": {
+    "sigma_squared": 4.93628852699972,
+    "length_scale": 117.56103506189768,
+    "sigma": 1.4312279069175113,
+    "gamma": 0.010000000012535216,
+    "mu": 35.001491431490706
+  },
+  "training_energy_score": 21.192474852463498,
+  "evaluations": 4452,
+  "elapsed_seconds": 0.875407700001233,
+  "n_fit_fields": 90,
+  "n_stations": 25,
+  "model_samples": 80,
+  "fit_settings": {
+    "de_maxiter": 80,
+    "de_popsize": 10,
+    "nm_maxiter": 300
+  },
+  "experiment_signature": "7a8736fd285a33983e6bd4c8bfa01ed7668ffe6e6e659ecdb5fc83a645bcad77"
+}

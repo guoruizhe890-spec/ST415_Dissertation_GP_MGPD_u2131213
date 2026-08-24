@@ -1,0 +1,22 @@
+{
+  "method": "alr",
+  "parameters": {
+    "sigma_squared": 4.999999999689964,
+    "length_scale": 91.79368616689351,
+    "sigma": 0.8338685489317808,
+    "gamma": 0.010000000006587451,
+    "mu": 30.400371310173853
+  },
+  "training_energy_score": 0.04825748876580631,
+  "evaluations": 4143,
+  "elapsed_seconds": 0.8920181000030425,
+  "n_fit_fields": 90,
+  "n_stations": 25,
+  "model_samples": 80,
+  "fit_settings": {
+    "de_maxiter": 80,
+    "de_popsize": 10,
+    "nm_maxiter": 300
+  },
+  "experiment_signature": "7a8736fd285a33983e6bd4c8bfa01ed7668ffe6e6e659ecdb5fc83a645bcad77"
+}

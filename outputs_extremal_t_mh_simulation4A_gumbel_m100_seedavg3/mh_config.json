@@ -1,0 +1,30 @@
+{
+  "scenario_name": "et_moderate",
+  "true_dof": 2.0,
+  "true_scale": 1.0,
+  "locations_per_dimension": 10,
+  "n_observations": 50,
+  "model_samples": 100,
+  "fixed_score_repeats": 3,
+  "burnin": 1000,
+  "m_keep": 1000,
+  "proposal_sd_dof_log": 0.2,
+  "proposal_sd_scale_log": 0.25,
+  "dof_bounds": [
+    0.5,
+    6.0
+  ],
+  "scale_bounds": [
+    0.25,
+    3.0
+  ],
+  "energy_weight": 0.1,
+  "variogram_weight": 0.9,
+  "learning_rate": 1.0,
+  "landscape_grid_size": 50,
+  "smoothing_sigma": 1.0,
+  "seed": 20260807,
+  "fixed_score_seed": 20270807,
+  "checkpoint_every": 50,
+  "resume_from_checkpoint": true
+}

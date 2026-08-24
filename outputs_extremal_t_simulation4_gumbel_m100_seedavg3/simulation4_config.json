@@ -1,0 +1,47 @@
+{
+  "locations_per_dimension": 10,
+  "landscape_n_observations": 50,
+  "landscape_model_samples": 100,
+  "landscape_score_repeats": 3,
+  "landscape_grid_size": 50,
+  "n_values": [
+    10,
+    20,
+    50,
+    80,
+    120
+  ],
+  "recovery_replicates": 20,
+  "recovery_model_samples": 100,
+  "de_maxiter": 50,
+  "de_popsize": 10,
+  "nm_maxiter": 200,
+  "dof_bounds": [
+    0.5,
+    6.0
+  ],
+  "scale_bounds": [
+    0.25,
+    3.0
+  ],
+  "energy_weight": 0.1,
+  "variogram_weight": 0.9,
+  "seed": 20260807,
+  "scenarios": [
+    {
+      "name": "et_strong_long_range",
+      "dof": 1.0,
+      "scale": 2.0
+    },
+    {
+      "name": "et_moderate",
+      "dof": 2.0,
+      "scale": 1.0
+    },
+    {
+      "name": "et_weak_short_range",
+      "dof": 4.0,
+      "scale": 0.5
+    }
+  ]
+}

@@ -28,9 +28,9 @@
   "total_iterations": 2000,
   "accepted": 965,
   "acceptance_rate": 0.4825,
-  "elapsed_seconds": 0.06655080000018643,
-  "resumed_from_checkpoint": true,
-  "completed_from_checkpoint": true,
-  "checkpoint_chain_path": "\\\\henchy.ads.warwick.ac.uk\\user63\\u\\u2131213\\Desktop\\ST415_Dissertation_GP_MGPD_u2131213\\outputs_brown_resnick_mh_simulation3A\\mh_chain_checkpoint.csv",
-  "checkpoint_state_path": "\\\\henchy.ads.warwick.ac.uk\\user63\\u\\u2131213\\Desktop\\ST415_Dissertation_GP_MGPD_u2131213\\outputs_brown_resnick_mh_simulation3A\\mh_checkpoint_state.json"
+  "elapsed_seconds": 18801.335013599994,
+  "resumed_from_checkpoint": false,
+  "completed_from_checkpoint": false,
+  "checkpoint_chain_path": "e:\\Development\\ST415_Dissertation_GP_MGPD_u2131213\\outputs_brown_resnick_mh_simulation3A\\mh_chain_checkpoint.csv",
+  "checkpoint_state_path": "e:\\Development\\ST415_Dissertation_GP_MGPD_u2131213\\outputs_brown_resnick_mh_simulation3A\\mh_checkpoint_state.json"
 }

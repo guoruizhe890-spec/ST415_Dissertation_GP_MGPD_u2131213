@@ -1,0 +1,20 @@
+{
+  "scenario": "br_moderate",
+  "replicate": 9,
+  "n_days": 80,
+  "true_alpha": 1.0,
+  "true_range": 4.0,
+  "alpha_hat": 1.05,
+  "range_hat": 3.7857142857142856,
+  "minimum_score": 2.19353316809923,
+  "alpha_error": 0.050000000000000044,
+  "range_error": -0.2142857142857144,
+  "euclidean_distance": 0.2200417400107053,
+  "relative_mse": 0.0026849489795918403,
+  "grid_size": 15,
+  "model_samples": 100,
+  "energy_weight": 0.1,
+  "variogram_weight": 0.9,
+  "elapsed_seconds": 2165.678733800014,
+  "seed": 30240213
+}

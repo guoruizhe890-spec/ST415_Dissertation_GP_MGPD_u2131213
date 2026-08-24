@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "config": {
+    "start_date": "1991-01-01",
+    "end_date": "2020-12-31",
+    "lon_bounds": [
+      3.0,
+      5.8
+    ],
+    "lat_bounds": [
+      43.0,
+      46.4
+    ],
+    "max_altitude_m": 500.0,
+    "n_stations": 25,
+    "minimum_q1_coverage": 0.999,
+    "blocks_per_year": 6,
+    "block_days": 14,
+    "minimum_valid_days_per_block": 12,
+    "kelvin_offset": 273.15,
+    "model_samples": 80,
+    "validation_samples": 200,
+    "fixed_seed": 20260813
+  },
+  "station_ids_in_matrix_order": [
+    7261001,
+    3059001,
+    34301002,
+    13001009,
+    1089001,
+    42005001,
+    30189001,
+    38384001,
+    71105001,
+    63113001,
+    84087001,
+    7010001,
+    69029001,
+    13047001,
+    84003002,
+    7159001,
+    34154001,
+    7064001,
+    26330001,
+    84025001,
+    13054001,
+    26198001,
+    3060001,
+    13103001,
+    38349001
+  ],
+  "alr_reference_station": 34154001,
+  "parameter_bounds": {
+    "sigma_squared": [
+      0.01,
+      5.0
+    ],
+    "length_scale": [
+      5.0,
+      705.0734720951158
+    ],
+    "sigma": [
+      0.1,
+      12.947394083848268
+    ],
+    "gamma": [
+      0.01,
+      2.0
+    ],
+    "mu": [
+      0.0,
+      59.849999999999994
+    ]
+  },
+  "fit_settings": {
+    "log": {
+      "de_maxiter": 100,
+      "de_popsize": 15,
+      "nm_maxiter": 500
+    },
+    "raw": {
+      "de_maxiter": 80,
+      "de_popsize": 10,
+      "nm_maxiter": 300
+    },
+    "clr": {
+      "de_maxiter": 80,
+      "de_popsize": 10,
+      "nm_maxiter": 300
+    },
+    "alr": {
+      "de_maxiter": 80,
+      "de_popsize": 10,
+      "nm_maxiter": 300
+    }
+  },
+  "block_fields_sha256": "23b9cbff068739bffd443efb4ffe5b8d0931c422b664660973df3bc3accb3dd2",
+  "locations_sha256": "d3aa3936ff382c040f116b6d77d16d20dc08088f218bbfbd10a25cbc28cc00bb",
+  "gpbc_source_sha256": "288c6d13d9d1f9251e059801ad1e4ad519fa9a0b305512673a0360a197c8ebfc",
+  "experiment_signature": "7a8736fd285a33983e6bd4c8bfa01ed7668ffe6e6e659ecdb5fc83a645bcad77",
+  "n_complete_fields": 180,
+  "n_fit_fields": 90,
+  "n_heldout_fields": 90
+}

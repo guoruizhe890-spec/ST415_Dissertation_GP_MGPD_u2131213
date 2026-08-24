@@ -1,0 +1,22 @@
+{
+  "method": "log",
+  "parameters": {
+    "sigma_squared": 4.999999999983823,
+    "length_scale": 117.42881384260104,
+    "sigma": 1.427489265768771,
+    "gamma": 0.010000014481556926,
+    "mu": 35.021753870227734
+  },
+  "training_energy_score": 0.06930370080271527,
+  "evaluations": 8211,
+  "elapsed_seconds": 1.6938322000023618,
+  "n_fit_fields": 90,
+  "n_stations": 25,
+  "model_samples": 80,
+  "fit_settings": {
+    "de_maxiter": 100,
+    "de_popsize": 15,
+    "nm_maxiter": 500
+  },
+  "experiment_signature": "7a8736fd285a33983e6bd4c8bfa01ed7668ffe6e6e659ecdb5fc83a645bcad77"
+}

@@ -1,0 +1,22 @@
+{
+  "method": "clr",
+  "parameters": {
+    "sigma_squared": 0.010000000725150908,
+    "length_scale": 705.0734720395908,
+    "sigma": 0.43370896815787885,
+    "gamma": 0.603927722995642,
+    "mu": 29.4558428588131
+  },
+  "training_energy_score": 0.034243011120304166,
+  "evaluations": 3751,
+  "elapsed_seconds": 0.7915227000012237,
+  "n_fit_fields": 90,
+  "n_stations": 25,
+  "model_samples": 80,
+  "fit_settings": {
+    "de_maxiter": 80,
+    "de_popsize": 10,
+    "nm_maxiter": 300
+  },
+  "experiment_signature": "7a8736fd285a33983e6bd4c8bfa01ed7668ffe6e6e659ecdb5fc83a645bcad77"
+}

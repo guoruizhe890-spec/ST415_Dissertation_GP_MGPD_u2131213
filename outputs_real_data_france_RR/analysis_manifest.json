@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "config": {
+    "start_date": "1991-01-01",
+    "end_date": "2020-12-31",
+    "lon_bounds": [
+      3.0,
+      5.8
+    ],
+    "lat_bounds": [
+      43.0,
+      46.4
+    ],
+    "max_altitude_m": 500.0,
+    "n_stations": 30,
+    "minimum_q1_coverage": 0.999,
+    "blocks_per_year": 6,
+    "block_days": 14,
+    "minimum_valid_days_per_block": 12,
+    "pseudocount_mm": 0.1,
+    "model_samples": 80,
+    "validation_samples": 200,
+    "fixed_seed": 20260813
+  },
+  "station_ids_in_matrix_order": [
+    7186001,
+    1391001,
+    13054001,
+    42182001,
+    30350001,
+    42225001,
+    30258001,
+    26307001,
+    26182001,
+    69257001,
+    84003002,
+    7033001,
+    1089001,
+    26330001,
+    42227001,
+    69029001,
+    26258001,
+    48051002,
+    7129001,
+    7279001,
+    84054001,
+    30183001,
+    84087001,
+    42145003,
+    42042001,
+    26113003,
+    7240001,
+    42011001,
+    30200002,
+    30202002
+  ],
+  "alr_reference_station": 1391001,
+  "parameter_bounds": {
+    "sigma_squared": [
+      0.01,
+      5.0
+    ],
+    "length_scale": [
+      5.0,
+      651.0413148723774
+    ],
+    "sigma": [
+      0.1,
+      60.65978243235579
+    ],
+    "gamma": [
+      0.01,
+      2.0
+    ],
+    "mu": [
+      1e-06,
+      183.0
+    ]
+  },
+  "fit_settings": {
+    "log": {
+      "de_maxiter": 100,
+      "de_popsize": 15,
+      "nm_maxiter": 500
+    },
+    "raw": {
+      "de_maxiter": 80,
+      "de_popsize": 10,
+      "nm_maxiter": 300
+    },
+    "clr": {
+      "de_maxiter": 80,
+      "de_popsize": 10,
+      "nm_maxiter": 300
+    },
+    "alr": {
+      "de_maxiter": 80,
+      "de_popsize": 10,
+      "nm_maxiter": 300
+    }
+  },
+  "block_fields_sha256": "ba9ba75589fd612df5d800980124eb6d25b15f2b44d1acf688c40c718dd03853",
+  "locations_sha256": "e1e3d7b9a2a66c6fbbbb14ed955a3696f95f05beb9d2925e0cc5d012c423b819",
+  "gpbc_source_sha256": "288c6d13d9d1f9251e059801ad1e4ad519fa9a0b305512673a0360a197c8ebfc",
+  "experiment_signature": "1927c4da5ba60696970cb2e0e117e6b3074e43b43dbd114240b91883f40cb8b6",
+  "n_complete_fields": 180,
+  "n_fit_fields": 90,
+  "n_heldout_fields": 90
+}
